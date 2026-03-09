@@ -140,11 +140,11 @@ export default function HomePage() {
             {
               id: "garden",              title: "Private Garden & Views",              description:
                 "Unwind in your secluded outdoor space with panoramic countryside vistas and native gardens.",              tag: "Nature",              imageSrc:
-                "http://img.b2bpic.net/free-photo/town-park-with-benches-fireplace_114579-13022.jpg",              imageAlt: "Private garden outdoor space"},
+                "http://img.b2bpic.net/free-photo/town-park-with-benches-fireplace_114579-13022.jpg?_wi=1",              imageAlt: "Private garden outdoor space"},
             {
               id: "amenities",              title: "Self-Contained Luxury",              description:
                 "Full kitchen, spa bathroom, heating, and all essentials for an effortless, indulgent stay.",              tag: "Comfort",              imageSrc:
-                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg",              imageAlt: "Luxury bathroom interior"},
+                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg?_wi=1",              imageAlt: "Luxury bathroom interior"},
           ]}
           animationType="slide-up"
           textboxLayout="default"
@@ -168,15 +168,15 @@ export default function HomePage() {
             {
               id: "nature-walks",              title: "Guided Nature Exploration",              description:
                 "Discover Tasmania's native flora and fauna on curated walking trails near the retreat.",              tag: "Adventure",              imageSrc:
-                "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg",              imageAlt: "Nature trail countryside landscape"},
+                "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg?_wi=1",              imageAlt: "Nature trail countryside landscape"},
             {
               id: "romantic-moments",              title: "Romantic Getaways",              description:
                 "Celebrate love in an intimate setting designed for connection, privacy, and tranquility.",              tag: "Romance",              imageSrc:
-                "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg",              imageAlt: "Exterior luxury retreat setting"},
+                "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg?_wi=1",              imageAlt: "Exterior luxury retreat setting"},
             {
               id: "wellness",              title: "Wellness & Relaxation",              description:
                 "Rejuvenate with spa amenities, meditation spaces, and the healing power of nature.",              tag: "Well-being",              imageSrc:
-                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg",              imageAlt: "Spa bathroom interior"},
+                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg?_wi=2",              imageAlt: "Spa bathroom interior"},
           ]}
           animationType="slide-up"
           textboxLayout="default"
@@ -199,7 +199,7 @@ export default function HomePage() {
           products={[
             {
               id: "ext-1",              name: "Exterior & Landscape",              price: "Scandinavian Design",              variant: "Countryside Setting",              imageSrc:
-                "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg",              imageAlt: "Barnhaus exterior with garden views"},
+                "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg?_wi=2",              imageAlt: "Barnhaus exterior with garden views"},
             {
               id: "int-1",              name: "Bedroom Sanctuary",              price: "Luxury Comfort",              variant: "Natural Light",              imageSrc:
                 "http://img.b2bpic.net/free-photo/cup-tea-cookies_23-2148832311.jpg",              imageAlt: "Minimalist bedroom interior"},
@@ -208,13 +208,13 @@ export default function HomePage() {
                 "http://img.b2bpic.net/free-photo/modern-kitchen-interior-design_23-2150772131.jpg",              imageAlt: "Modern kitchen interior"},
             {
               id: "bath",              name: "Spa Bathroom",              price: "Luxury Indulgence",              variant: "Natural Materials",              imageSrc:
-                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg",              imageAlt: "Spa-style bathroom"},
+                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg?_wi=3",              imageAlt: "Spa-style bathroom"},
             {
               id: "garden",              name: "Private Garden",              price: "Peaceful Outdoor",              variant: "Native Flora",              imageSrc:
-                "http://img.b2bpic.net/free-photo/town-park-with-benches-fireplace_114579-13022.jpg",              imageAlt: "Private garden space"},
+                "http://img.b2bpic.net/free-photo/town-park-with-benches-fireplace_114579-13022.jpg?_wi=2",              imageAlt: "Private garden space"},
             {
               id: "nature",              name: "Surrounding Nature",              price: "Scenic Landscape",              variant: "Tasmania Countryside",              imageSrc:
-                "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg",              imageAlt: "Countryside landscape views"},
+                "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg?_wi=2",              imageAlt: "Countryside landscape views"},
           ]}
           gridVariant="bento-grid"
           textboxLayout="default"
