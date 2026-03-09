@@ -79,7 +79,7 @@ export default function GalleryPage() {
               title: "Exterior & Landscape",
               description: "Scandinavian architecture nestled in Tasmania's countryside, surrounded by native gardens and panoramic views.",
               tag: "Exterior",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg?_wi=3",
               imageAlt: "Barnhaus exterior with garden views",
             },
             {
@@ -87,7 +87,7 @@ export default function GalleryPage() {
               title: "Bedroom Sanctuary",
               description: "Minimalist luxury bedroom with natural light, premium bedding, and serene views of the countryside.",
               tag: "Bedroom",
-              imageSrc: "http://img.b2bpic.net/free-photo/cup-tea-cookies_23-2148832311.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/cup-tea-cookies_23-2148832311.jpg?_wi=4",
               imageAlt: "Minimalist bedroom interior",
             },
             {
@@ -95,7 +95,7 @@ export default function GalleryPage() {
               title: "Kitchen Retreat",
               description: "Modern minimalist kitchen fully equipped with contemporary appliances and natural materials throughout.",
               tag: "Kitchen",
-              imageSrc: "http://img.b2bpic.net/free-photo/modern-kitchen-interior-design_23-2150772131.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/modern-kitchen-interior-design_23-2150772131.jpg?_wi=4",
               imageAlt: "Modern kitchen interior",
             },
             {
@@ -103,7 +103,7 @@ export default function GalleryPage() {
               title: "Spa Bathroom",
               description: "Luxury spa-inspired bathroom featuring natural materials, ambient lighting, and premium wellness amenities.",
               tag: "Bathroom",
-              imageSrc: "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg?_wi=5",
               imageAlt: "Spa-style bathroom",
             },
           ]}
@@ -128,7 +128,7 @@ export default function GalleryPage() {
               name: "Exterior & Landscape",
               price: "Scandinavian Design",
               variant: "Countryside Setting",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg?_wi=4",
               imageAlt: "Barnhaus exterior with garden views",
             },
             {
@@ -136,7 +136,7 @@ export default function GalleryPage() {
               name: "Bedroom Sanctuary",
               price: "Luxury Comfort",
               variant: "Natural Light",
-              imageSrc: "http://img.b2bpic.net/free-photo/cup-tea-cookies_23-2148832311.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/cup-tea-cookies_23-2148832311.jpg?_wi=5",
               imageAlt: "Minimalist bedroom interior",
             },
             {
@@ -144,7 +144,7 @@ export default function GalleryPage() {
               name: "Kitchen Retreat",
               price: "Modern Minimalist",
               variant: "Fully Equipped",
-              imageSrc: "http://img.b2bpic.net/free-photo/modern-kitchen-interior-design_23-2150772131.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/modern-kitchen-interior-design_23-2150772131.jpg?_wi=5",
               imageAlt: "Modern kitchen interior",
             },
             {
@@ -152,7 +152,7 @@ export default function GalleryPage() {
               name: "Spa Bathroom",
               price: "Luxury Indulgence",
               variant: "Natural Materials",
-              imageSrc: "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg?_wi=6",
               imageAlt: "Spa-style bathroom",
             },
             {
@@ -160,7 +160,7 @@ export default function GalleryPage() {
               name: "Private Garden",
               price: "Peaceful Outdoor",
               variant: "Native Flora",
-              imageSrc: "http://img.b2bpic.net/free-photo/town-park-with-benches-fireplace_114579-13022.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/town-park-with-benches-fireplace_114579-13022.jpg?_wi=3",
               imageAlt: "Private garden space",
             },
             {
@@ -168,7 +168,7 @@ export default function GalleryPage() {
               name: "Surrounding Nature",
               price: "Scenic Landscape",
               variant: "Tasmania Countryside",
-              imageSrc: "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg?_wi=3",
               imageAlt: "Countryside landscape views",
             },
           ]}
