@@ -79,7 +79,7 @@ export default function ExperiencePage() {
               title: "Guided Nature Exploration",
               description: "Discover Tasmania's pristine landscapes on curated walking trails surrounding the retreat. Expert guides share insights into local ecosystems and native wildlife.",
               tag: "Adventure",
-              imageSrc: "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg?_wi=4",
               imageAlt: "Nature trail countryside landscape",
             },
             {
@@ -87,7 +87,7 @@ export default function ExperiencePage() {
               title: "Romantic Getaways",
               description: "Celebrate your love story in an intimate setting designed for connection. Sunset dinners, champagne on the garden terrace, and private moments in nature.",
               tag: "Romance",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg?_wi=5",
               imageAlt: "Exterior luxury retreat setting",
             },
             {
@@ -95,7 +95,7 @@ export default function ExperiencePage() {
               title: "Wellness & Relaxation",
               description: "Rejuvenate through guided wellness sessions, spa treatments, meditation spaces, and the natural healing power of Tasmania's countryside.",
               tag: "Well-being",
-              imageSrc: "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg?_wi=7",
               imageAlt: "Spa bathroom interior",
             },
           ]}
@@ -121,7 +121,7 @@ export default function ExperiencePage() {
               quote: "We celebrated our 10th anniversary at Barnhaus, and it was absolutely magical. The intimate setting, stunning views, and thoughtful touches made it the most special retreat we've ever experienced. We can't wait to return.",
               name: "Sarah & James Mitchell",
               role: "Anniversary Travelers",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-romantic-couple-autumn-park-having-fun_482257-34153.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-romantic-couple-autumn-park-having-fun_482257-34153.jpg?_wi=2",
               imageAlt: "Happy couple guests",
             },
             {
@@ -130,7 +130,7 @@ export default function ExperiencePage() {
               quote: "As someone living in the city, staying at Barnhaus reconnected me with nature in a profound way. The guided walks were enlightening, and simply being in this serene space healed parts of my soul I didn't know needed healing.",
               name: "David Chen",
               role: "Urban Visitor",
-              imageSrc: "http://img.b2bpic.net/free-photo/mature-grey-beard-businessman-wearing-casual-grey-jacket-looking-thru-tree-trunks-leaning-one-life-after-40-years-concept-problems-depression-middle-age-crisis_549566-1022.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/mature-grey-beard-businessman-wearing-casual-grey-jacket-looking-thru-tree-trunks-leaning-one-life-after-40-years-concept-problems-depression-middle-age-crisis_549566-1022.jpg?_wi=2",
               imageAlt: "David Chen portrait",
             },
             {
@@ -139,7 +139,7 @@ export default function ExperiencePage() {
               quote: "I was skeptical about eco-friendly accommodations, but Barnhaus proved that sustainable living doesn't mean compromising on comfort. Every detail reflects genuine care for both guests and the planet. Truly exceptional.",
               name: "Emma Rodriguez",
               role: "Conscious Traveler",
-              imageSrc: "http://img.b2bpic.net/free-photo/shocked-young-woman-getting-good-news_1262-20415.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/shocked-young-woman-getting-good-news_1262-20415.jpg?_wi=2",
               imageAlt: "Emma Rodriguez portrait",
             },
           ]}
