@@ -142,7 +142,7 @@ export default function HomePage() {
                 "Stay connected with complimentary high-speed internet throughout the retreat.",
               tag: "Connectivity",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/woman-speaking-phone-sofa_23-2147778855.jpg",
+                "http://img.b2bpic.net/free-photo/woman-speaking-phone-sofa_23-2147778855.jpg?_wi=1",
               imageAlt: "Modern accommodation interior",
             },
             {
@@ -152,7 +152,7 @@ export default function HomePage() {
                 "Unwind in your secluded outdoor space with panoramic countryside vistas and native gardens.",
               tag: "Nature",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/town-park-with-benches-fireplace_114579-13022.jpg",
+                "http://img.b2bpic.net/free-photo/town-park-with-benches-fireplace_114579-13022.jpg?_wi=1",
               imageAlt: "Private garden outdoor space",
             },
             {
@@ -162,7 +162,7 @@ export default function HomePage() {
                 "Full kitchen, spa bathroom, heating, and all essentials for an effortless, indulgent stay.",
               tag: "Comfort",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg",
+                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg?_wi=1",
               imageAlt: "Luxury bathroom interior",
             },
           ]}
@@ -194,7 +194,7 @@ export default function HomePage() {
                 "Discover Tasmania's native flora and fauna on curated walking trails near the retreat.",
               tag: "Adventure",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg",
+                "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg?_wi=1",
               imageAlt: "Nature trail countryside landscape",
             },
             {
@@ -204,7 +204,7 @@ export default function HomePage() {
                 "Celebrate love in an intimate setting designed for connection, privacy, and tranquility.",
               tag: "Romance",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg",
+                "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg?_wi=1",
               imageAlt: "Exterior luxury retreat setting",
             },
             {
@@ -214,7 +214,7 @@ export default function HomePage() {
                 "Rejuvenate with spa amenities, meditation spaces, and the healing power of nature.",
               tag: "Well-being",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg",
+                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg?_wi=2",
               imageAlt: "Spa bathroom interior",
             },
           ]}
@@ -245,7 +245,7 @@ export default function HomePage() {
               price: "Scandinavian Design",
               variant: "Countryside Setting",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg",
+                "http://img.b2bpic.net/free-photo/beautiful-colorful-peacock-perched-wooden-hut-zoo_181624-1984.jpg?_wi=2",
               imageAlt: "Barnhaus exterior with garden views",
             },
             {
@@ -254,7 +254,7 @@ export default function HomePage() {
               price: "Luxury Comfort",
               variant: "Natural Light",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/cup-tea-cookies_23-2148832311.jpg",
+                "http://img.b2bpic.net/free-photo/cup-tea-cookies_23-2148832311.jpg?_wi=1",
               imageAlt: "Minimalist bedroom interior",
             },
             {
@@ -263,7 +263,7 @@ export default function HomePage() {
               price: "Modern Minimalist",
               variant: "Fully Equipped",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/modern-kitchen-interior-design_23-2150772131.jpg",
+                "http://img.b2bpic.net/free-photo/modern-kitchen-interior-design_23-2150772131.jpg?_wi=1",
               imageAlt: "Modern kitchen interior",
             },
             {
@@ -272,7 +272,7 @@ export default function HomePage() {
               price: "Luxury Indulgence",
               variant: "Natural Materials",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg",
+                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg?_wi=3",
               imageAlt: "Spa-style bathroom",
             },
             {
@@ -281,7 +281,7 @@ export default function HomePage() {
               price: "Peaceful Outdoor",
               variant: "Native Flora",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/town-park-with-benches-fireplace_114579-13022.jpg",
+                "http://img.b2bpic.net/free-photo/town-park-with-benches-fireplace_114579-13022.jpg?_wi=2",
               imageAlt: "Private garden space",
             },
             {
@@ -290,7 +290,7 @@ export default function HomePage() {
               price: "Scenic Landscape",
               variant: "Tasmania Countryside",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg",
+                "http://img.b2bpic.net/free-photo/grass-covered-sand-dunes_181624-38727.jpg?_wi=2",
               imageAlt: "Countryside landscape views",
             },
           ]}
@@ -325,7 +325,7 @@ export default function HomePage() {
               name: "Sarah & James Mitchell",
               role: "Travelers",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/beautiful-romantic-couple-autumn-park-having-fun_482257-34153.jpg",
+                "http://img.b2bpic.net/free-photo/beautiful-romantic-couple-autumn-park-having-fun_482257-34153.jpg?_wi=1",
               imageAlt: "Happy couple guests",
             },
             {
@@ -336,7 +336,7 @@ export default function HomePage() {
               name: "David Chen",
               role: "Sustainability Advocate",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/mature-grey-beard-businessman-wearing-casual-grey-jacket-looking-thru-tree-trunks-leaning-one-life-after-40-years-concept-problems-depression-middle-age-crisis_549566-1022.jpg",
+                "http://img.b2bpic.net/free-photo/mature-grey-beard-businessman-wearing-casual-grey-jacket-looking-thru-tree-trunks-leaning-one-life-after-40-years-concept-problems-depression-middle-age-crisis_549566-1022.jpg?_wi=1",
               imageAlt: "David Chen portrait",
             },
             {
@@ -347,7 +347,7 @@ export default function HomePage() {
               name: "Emma Rodriguez",
               role: "Wellness Enthusiast",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/shocked-young-woman-getting-good-news_1262-20415.jpg",
+                "http://img.b2bpic.net/free-photo/shocked-young-woman-getting-good-news_1262-20415.jpg?_wi=1",
               imageAlt: "Emma Rodriguez portrait",
             },
             {
@@ -452,7 +452,7 @@ export default function HomePage() {
                 "Advanced solar panels provide all energy needs, with backup systems ensuring uninterrupted comfort.",
               tag: "Renewable Energy",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/young-engineer-working-energy-innovations_23-2148820158.jpg",
+                "http://img.b2bpic.net/free-photo/young-engineer-working-energy-innovations_23-2148820158.jpg?_wi=1",
               imageAlt: "Solar panel renewable energy system",
             },
             {
@@ -462,7 +462,7 @@ export default function HomePage() {
                 "Sophisticated collection and filtration systems capture and purify rainwater for household use.",
               tag: "Water Conservation",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/close-up-hands-man-beautiful-thai-costumes-splashing-with-water-bowl-temple-songkran-festival-thai-new-year-family-day-april_1150-61779.jpg",
+                "http://img.b2bpic.net/free-photo/close-up-hands-man-beautiful-thai-costumes-splashing-with-water-bowl-temple-songkran-festival-thai-new-year-family-day-april_1150-61779.jpg?_wi=1",
               imageAlt: "Water conservation system",
             },
             {
@@ -472,7 +472,7 @@ export default function HomePage() {
                 "Sourced responsibly, our materials include reclaimed wood, natural textiles, and non-toxic finishes.",
               tag: "Eco-Materials",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/top-view-plants-laboratory-glassware_23-2148785032.jpg",
+                "http://img.b2bpic.net/free-photo/top-view-plants-laboratory-glassware_23-2148785032.jpg?_wi=1",
               imageAlt: "Natural sustainable building materials",
             },
           ]}

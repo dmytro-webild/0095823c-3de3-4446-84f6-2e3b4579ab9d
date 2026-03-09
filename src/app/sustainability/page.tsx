@@ -80,7 +80,7 @@ export default function SustainabilityPage() {
                 "Advanced solar panels provide all energy needs, with backup systems ensuring uninterrupted comfort.",
               tag: "Renewable Energy",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/young-engineer-working-energy-innovations_23-2148820158.jpg",
+                "http://img.b2bpic.net/free-photo/young-engineer-working-energy-innovations_23-2148820158.jpg?_wi=2",
               imageAlt: "Solar panel renewable energy system",
             },
             {
@@ -90,7 +90,7 @@ export default function SustainabilityPage() {
                 "Sophisticated collection and filtration systems capture and purify rainwater for household use.",
               tag: "Water Conservation",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/close-up-hands-man-beautiful-thai-costumes-splashing-with-water-bowl-temple-songkran-festival-thai-new-year-family-day-april_1150-61779.jpg",
+                "http://img.b2bpic.net/free-photo/close-up-hands-man-beautiful-thai-costumes-splashing-with-water-bowl-temple-songkran-festival-thai-new-year-family-day-april_1150-61779.jpg?_wi=2",
               imageAlt: "Water conservation system",
             },
             {
@@ -100,7 +100,7 @@ export default function SustainabilityPage() {
                 "Sourced responsibly, our materials include reclaimed wood, natural textiles, and non-toxic finishes.",
               tag: "Eco-Materials",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/top-view-plants-laboratory-glassware_23-2148785032.jpg",
+                "http://img.b2bpic.net/free-photo/top-view-plants-laboratory-glassware_23-2148785032.jpg?_wi=2",
               imageAlt: "Natural sustainable building materials",
             },
           ]}

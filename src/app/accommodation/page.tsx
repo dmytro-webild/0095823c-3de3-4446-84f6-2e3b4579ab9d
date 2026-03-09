@@ -82,7 +82,7 @@ export default function AccommodationPage() {
                 "Serene sleeping quarters with premium bedding, natural light, and minimalist design for ultimate relaxation.",
               tag: "Rest",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/cup-tea-cookies_23-2148832311.jpg",
+                "http://img.b2bpic.net/free-photo/cup-tea-cookies_23-2148832311.jpg?_wi=2",
               imageAlt: "Luxury bedroom interior",
             },
             {
@@ -92,7 +92,7 @@ export default function AccommodationPage() {
                 "Modern amenities for self-catering, including quality appliances and sustainable cookware.",
               tag: "Culinary",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/modern-kitchen-interior-design_23-2150772131.jpg",
+                "http://img.b2bpic.net/free-photo/modern-kitchen-interior-design_23-2150772131.jpg?_wi=2",
               imageAlt: "Modern kitchen design",
             },
             {
@@ -102,7 +102,7 @@ export default function AccommodationPage() {
                 "Luxurious spa-style bathroom with natural materials, eco-friendly toiletries, and rainfall shower.",
               tag: "Wellness",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg",
+                "http://img.b2bpic.net/free-photo/minimal-bathroom-authentic-interior-design_53876-126793.jpg?_wi=4",
               imageAlt: "Spa bathroom interior",
             },
           ]}
@@ -133,7 +133,7 @@ export default function AccommodationPage() {
               price: "100% Organic",
               variant: "Egyptian Cotton",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/cup-tea-cookies_23-2148832311.jpg",
+                "http://img.b2bpic.net/free-photo/cup-tea-cookies_23-2148832311.jpg?_wi=3",
               imageAlt: "Premium bedding setup",
             },
             {
@@ -142,7 +142,7 @@ export default function AccommodationPage() {
               price: "Complimentary",
               variant: "Unlimited Access",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/woman-speaking-phone-sofa_23-2147778855.jpg",
+                "http://img.b2bpic.net/free-photo/woman-speaking-phone-sofa_23-2147778855.jpg?_wi=2",
               imageAlt: "Connected living space",
             },
             {
@@ -151,7 +151,7 @@ export default function AccommodationPage() {
               price: "Solar Powered",
               variant: "Efficient Heating",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/modern-kitchen-interior-design_23-2150772131.jpg",
+                "http://img.b2bpic.net/free-photo/modern-kitchen-interior-design_23-2150772131.jpg?_wi=3",
               imageAlt: "Climate control system",
             },
           ]}
